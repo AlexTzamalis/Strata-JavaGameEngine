@@ -1,0 +1,45 @@
+Strata Engine Academic License
+
+Copyright (c) 2026-2027 Alex Tzamalis. All rights reserved.
+
+This software and its associated documentation (the "Software") were
+developed as part of a final-year thesis project. The Software is
+made available for academic review, education and non-commercial
+research, subject to the conditions below.
+
+1. Permitted use. Permission is granted, free of charge, to any person
+   to view, download, compile, run and modify the Software for personal
+   study, teaching, academic assessment or non-commercial research.
+
+2. Attribution. Any publication, report, presentation or derivative
+   work that uses or builds on the Software must credit the author and
+   cite the project as:
+
+       A. Tzamalis, "Strata: A Modular 2D Game Framework and Editor
+       in Java".
+
+       A. Tzamalis, "Emberfall: A top-down RPG Game made in Java with Strata.
+
+   Redistributed copies, in whole or in substantial part, must retain
+   this license and the copyright notice above.
+
+3. Assessment. The examining institution, its supervisors and its
+   examiners may reproduce, archive and distribute the Software as
+   required for the assessment, archiving and plagiarism checking of
+   the thesis.
+
+4. Commercial use. Any commercial use of the Software, including
+   selling it, bundling it with a commercial product or offering it as
+   a paid service, requires prior written permission from the author.
+
+5. Third-party material. Third-party libraries and assets referenced
+   or bundled by the Software remain under their own licenses, as
+   listed in the project documentation.
+
+6. No warranty. THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF
+   ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE
+   WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+   NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY
+   CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT,
+   TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
+   SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
